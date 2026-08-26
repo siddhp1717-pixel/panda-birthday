@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Happy Birthday Panda 🐼</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="hearts"></div>
+
+<section class="screen active" id="welcome">
+  <div class="spark">✦</div>
+  <p class="small">A little surprise for my favourite person...</p>
+  <h1>Hey<br><span>Bestie!</span> 🐼</h1>
+  <div class="hero"><img src="images/panda1.jpg"></div>
+  <p class="intro">I made something special<br>just for you 💗</p>
+  <button onclick="openBirthday()">Have a look at it 💝</button>
+</section>
+
+<section class="screen" id="birthday">
+  <div id="confetti"></div>
+  <div class="card">
+    <div class="panda">🐼</div>
+    <p class="small">Today is your special day!</p>
+    <h2>HAPPY<br><span>BIRTHDAY</span></h2>
+    <h3>🐼 PANDA 🐼</h3>
+    <div class="photo"><img id="slide" src="images/panda2.jpg"></div>
+    <div class="dots">
+      <i onclick="showSlide(0)" class="active"></i><i onclick="showSlide(1)"></i>
+      <i onclick="showSlide(2)"></i><i onclick="showSlide(3)"></i>
+    </div>
+    <p class="message">May your day be filled with happiness,<br>smiles, memories & lots of love! 💗</p>
+    <button onclick="showWishes()">Make a Wish ✨</button>
+  </div>
+</section>
+
+<section class="screen" id="wishes">
+  <div class="panda">🐼</div>
+  <p class="small">Some little words for my Panda...</p>
+  <h2 class="title">For My<br><span>Panda 💗</span></h2>
+  <div class="wish"><img src="images/panda3.jpg"><div><h3>You are special 🐼</h3><p>You make normal days happier and every memory more special.</p></div></div>
+  <div class="wish"><b>💖</b><div><h3>Keep smiling</h3><p>Never stop smiling. Your smile is one of the cutest things ever!</p></div></div>
+  <div class="wish"><b>✨</b><div><h3>Stay amazing</h3><p>I hope you get everything you dream about and always stay happy.</p></div></div>
+  <button onclick="showLetter()">One Last Surprise 💌</button>
+</section>
+
+<section class="screen" id="letter">
+  <div class="letter">
+    <img src="images/panda4.jpg">
+    <article>
+      <h2>Dear Panda,</h2>
+      <p>Happy Birthday to the most amazing bestie! 🐼💗</p>
+      <p>I just want you to know how lucky I feel to have someone like you in my life. You make everything happier, funnier and more memorable.</p>
+      <p>On your special day, I wish you endless happiness, beautiful memories and everything your heart wishes for.</p>
+      <p>Keep smiling, keep shining and never change the beautiful person you are. ✨</p>
+      <strong>HAPPY BIRTHDAY PANDA! 🐼🎂💗</strong>
+      <em>Your Bestie ❤️</em>
+    </article>
+  </div>
+  <button onclick="restart()">See It Again 🔄</button>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
